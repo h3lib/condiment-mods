@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "mods": [
+    {
+      "id": "h3lib",
+      "version": "0.17.1",
+      "file": "libh3lib.so",
+      "path": "mods/h3lib/libh3lib.so",
+      "size": 48945568,
+      "sha256": "9d5f596a636377056525346ede8e3c43bc11b661a4e8240c73fae3111a17aef3",
+      "game": "20261221A",
+      "name": "H3Lib",
+      "author": "Tom (h3lib)",
+      "description": "The library that mods made with H3Lib need. Get it if a mod says it needs H3Lib. It also adds pages to the board right of the stairs in the hub, with a list of your mods.",
+      "home": "https://github.com/h3lib/h3lib",
+      "license": "MIT",
+      "tags": [
+        "library"
+      ],
+      "icon": "mods/h3lib/icon.png"
+    }
+  ]
+}

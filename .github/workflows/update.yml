@@ -1,0 +1,32 @@
+# Puts new releases of the mods in mods.json into the list, every 3 hours or by hand.
+name: Update the mods
+
+on:
+  schedule:
+    - cron: "43 */3 * * *"
+  push:
+    branches: [main]
+    paths: [mods.json, update.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add index.json mods
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the mods"
+          git push

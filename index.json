@@ -3,11 +3,11 @@
   "mods": [
     {
       "id": "h3lib",
-      "version": "0.18.0",
+      "version": "0.19.0",
       "file": "libh3lib.so",
       "path": "mods/h3lib/libh3lib.so",
-      "size": 48947104,
-      "sha256": "b8d969d8f3e1145af7bfb3f6295a1964f7ede2101dac11bd484561672d234a91",
+      "size": 48961440,
+      "sha256": "86b1ea63280781d8e2bd242c5a110ebb757369c554f95e726c958b594cb6049f",
       "game": "20261221A",
       "name": "H3Lib",
       "author": "Tom (h3lib)",
